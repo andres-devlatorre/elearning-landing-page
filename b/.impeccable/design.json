@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-30T17:20:35.599495Z",
+  "title": "Design System: Behow (variant B)",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#f1f4f2",
+        "tonalRamp": [
+          "#232925",
+          "#3c4940",
+          "#54685b",
+          "#6c8976",
+          "#8ba293",
+          "#abbab0",
+          "#cdd5d0",
+          "#f1f3f2"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#969696",
+          "#b2b2b2",
+          "#d1d1d1",
+          "#f2f2f2"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Production Ink",
+        "canonical": "#0f1d19",
+        "tonalRamp": [
+          "#1e2f2a",
+          "#325349",
+          "#44796a",
+          "#54a18b",
+          "#78b5a4",
+          "#9fc6bb",
+          "#c7dbd6",
+          "#f0f5f3"
+        ]
+      },
+      "ink-hover": {
+        "role": "primary",
+        "displayName": "Ink Hover",
+        "canonical": "#24352f",
+        "tonalRamp": [
+          "#212b28",
+          "#384c45",
+          "#4e6e63",
+          "#639181",
+          "#84a99c",
+          "#a7beb6",
+          "#cbd7d3",
+          "#f1f4f3"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#4a5a54",
+        "tonalRamp": [
+          "#242927",
+          "#3d4744",
+          "#566660",
+          "#6f867d",
+          "#8da099",
+          "#acb9b4",
+          "#ced4d2",
+          "#f2f3f2"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "#5d6b66",
+        "tonalRamp": [
+          "#242827",
+          "#3f4643",
+          "#596460",
+          "#72837d",
+          "#909d98",
+          "#aeb7b4",
+          "#cfd3d2",
+          "#f2f3f2"
+        ]
+      },
+      "evergreen": {
+        "role": "secondary",
+        "displayName": "Evergreen",
+        "canonical": "#135443",
+        "tonalRamp": [
+          "#16372e",
+          "#216352",
+          "#2a9377",
+          "#2fc69f",
+          "#5ad3b3",
+          "#8bdac5",
+          "#bce6db",
+          "#edf7f5"
+        ]
+      },
+      "evergreen-tint": {
+        "role": "secondary",
+        "displayName": "Evergreen Tint",
+        "canonical": "#e2ece7",
+        "tonalRamp": [
+          "#212c26",
+          "#374d42",
+          "#4d705e",
+          "#61937a",
+          "#82aa96",
+          "#a5c0b2",
+          "#cad8d1",
+          "#f1f4f2"
+        ]
+      },
+      "apricot": {
+        "role": "tertiary",
+        "displayName": "Apricot",
+        "canonical": "#f2aa6b",
+        "tonalRamp": [
+          "#3c2510",
+          "#6e3f17",
+          "#a45a18",
+          "#df7416",
+          "#e79146",
+          "#e7af7e",
+          "#edcfb6",
+          "#f9f2ec"
+        ]
+      },
+      "apricot-hover": {
+        "role": "tertiary",
+        "displayName": "Apricot Hover",
+        "canonical": "#f5ba86",
+        "tonalRamp": [
+          "#3c2510",
+          "#6e4016",
+          "#a55a18",
+          "#e07415",
+          "#e89145",
+          "#e8af7d",
+          "#edcfb5",
+          "#f9f2ec"
+        ]
+      },
+      "apricot-tint": {
+        "role": "tertiary",
+        "displayName": "Apricot Tint",
+        "canonical": "#fbeadb",
+        "tonalRamp": [
+          "#3b2511",
+          "#6c4019",
+          "#a15a1c",
+          "#db741a",
+          "#e3924a",
+          "#e5af80",
+          "#ebcfb7",
+          "#f8f2ec"
+        ]
+      },
+      "apricot-ink": {
+        "role": "tertiary",
+        "displayName": "Apricot Ink",
+        "canonical": "#7a4515",
+        "tonalRamp": [
+          "#392514",
+          "#67401e",
+          "#995b24",
+          "#cf7626",
+          "#da9353",
+          "#dfb086",
+          "#e8d0ba",
+          "#f8f2ed"
+        ]
+      },
+      "screen": {
+        "role": "neutral",
+        "displayName": "Screen",
+        "canonical": "#e4ebe7",
+        "tonalRamp": [
+          "#222a26",
+          "#3b4a41",
+          "#526b5d",
+          "#688c78",
+          "#88a594",
+          "#a9bcb1",
+          "#ccd6d0",
+          "#f1f3f2"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline"
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline"
+      },
+      "on-dark": {
+        "role": "neutral",
+        "displayName": "On Dark"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles; the split form greys the first line."
+      },
+      "headline-sm": {
+        "displayName": "Headline small",
+        "purpose": "FAQ intro, closing call, service panel title."
+      },
+      "step": {
+        "displayName": "Step",
+        "purpose": "One-word step names."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Field points and quotes."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero subline."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button labels."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Measurements and labels attached to content."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "BEHOW in nav and footer."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 1px 2px rgba(15, 29, 25, .06), 0 12px 32px -8px rgba(15, 29, 25, .16)",
+        "purpose": "Player window, status card, play button, booking dock."
+      },
+      {
+        "name": "feature-screen",
+        "value": "0 24px 60px -20px rgba(0, 0, 0, .45)",
+        "purpose": "The trailer inside the colour field."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All transitions and reveals."
+      },
+      {
+        "name": "panel-in",
+        "value": "0.45s, 6px rise",
+        "purpose": "Service panel on tab change only."
+      },
+      {
+        "name": "status-step",
+        "value": "520ms per row, 400ms delay",
+        "purpose": "Course status card reveal, once on first view at 60% visibility."
+      },
+      {
+        "name": "dock",
+        "value": "0.35s translateY",
+        "purpose": "Mobile booking dock in and out."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "860px"
+      },
+      {
+        "name": "compact-nav",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one action on light surfaces: Book a call.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Book a call</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:6px;background:#0f1d19;color:#fff;font:500 1rem/1 Inter,system-ui,sans-serif;text-decoration:none;transition:background-color .2s}.ds-btn:hover{background:#24352f}.ds-btn:focus-visible{outline:2px solid #135443;outline-offset:3px}"
+    },
+    {
+      "name": "Button on Evergreen",
+      "kind": "button",
+      "refersTo": "button-on-dark",
+      "description": "The action inside the colour field and the closing call.",
+      "html": "<div class=\"ds-dark\"><a class=\"ds-btn-light\" href=\"#\">Book a call</a></div>",
+      "css": ".ds-dark{padding:24px;background:#135443;border-radius:18px}.ds-btn-light{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:6px;background:#f2aa6b;color:#0f1d19;font:500 1rem/1 Inter,system-ui,sans-serif;text-decoration:none;transition:background-color .2s}.ds-btn-light:hover{background:#f5ba86}.ds-btn-light:focus-visible{outline:2px solid #fff;outline-offset:3px}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "The quiet secondary action: Watch the trailer, Email us.",
+      "html": "<a class=\"ds-link\" href=\"#\">Watch the trailer</a>",
+      "css": ".ds-link{color:#0f1d19;font:500 1rem/1.5 Inter,system-ui,sans-serif;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:rgba(15,29,25,.18);transition:text-decoration-color .2s}.ds-link:hover{text-decoration-color:currentColor}.ds-link:focus-visible{outline:2px solid #135443;outline-offset:3px;border-radius:4px}"
+    },
+    {
+      "name": "Service Tab",
+      "kind": "chip",
+      "refersTo": "tab-selected",
+      "description": "Tabs over one panel; the selected tab fills apricot.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab\" aria-selected=\"true\"><b>Complete online courses</b><span>Planned, scripted and built for you.</span></button><button class=\"ds-tab\" aria-selected=\"false\"><b>Video and animation</b><span>Filming, animation and explainers.</span></button></div>",
+      "css": ".ds-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ds-tab{display:grid;gap:4px;text-align:left;padding:22px;border:0;border-radius:18px;background:transparent;color:#0f1d19;font:inherit;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1)}.ds-tab b{font:500 1.0625rem/1.3 'Inter Tight',Inter,sans-serif}.ds-tab span{font-size:.9375rem;color:#4a5a54}.ds-tab:hover{background:rgba(15,29,25,.045)}.ds-tab[aria-selected=true]{background:#f2aa6b}.ds-tab[aria-selected=true] span{color:#0f1d19}.ds-tab:focus-visible{outline:2px solid #135443;outline-offset:3px}"
+    },
+    {
+      "name": "Step Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White card with hairline border, a one-word step name and a mono timing.",
+      "html": "<article class=\"ds-step\"><p class=\"ds-step-label\">Step 1</p><h3>Brief</h3><p>You talk us through what you know. No slides or script needed.</p><p class=\"ds-when\">[Week 1]</p></article>",
+      "css": ".ds-step{max-width:340px;padding:28px;background:#fff;border:1px solid rgba(15,29,25,.10);border-radius:18px;font-family:Inter,system-ui,sans-serif;color:#0f1d19}.ds-step-label{margin:0;font-size:.9375rem;font-weight:600}.ds-step h3{margin:36px 0 12px;font:500 3rem/1 'Inter Tight',Inter,sans-serif;letter-spacing:-.035em}.ds-step p{margin:0;color:#4a5a54}.ds-when{margin-top:28px!important;font:500 .75rem/1 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#5d6b66!important}"
+    },
+    {
+      "name": "Course Status Card",
+      "kind": "custom",
+      "refersTo": "status",
+      "description": "Signature: the course moving from brief to launch; ticks through its stages once on first view.",
+      "html": "<div class=\"ds-status\"><p class=\"ds-status-title\">Course status</p><div class=\"ds-meter\"><span></span></div><dl><div><dt>Brief</dt><dd class=\"ok\">Done</dd></div><div><dt>Scripts</dt><dd class=\"ok\">Approved</dd></div><div><dt>Filming</dt><dd class=\"ok\">Done</dd></div><div><dt>Build</dt><dd class=\"busy\">In progress</dd></div><div><dt>Launch</dt><dd>Next</dd></div></dl></div>",
+      "css": ".ds-status{width:236px;padding:16px 18px 8px;background:#fff;border:1px solid rgba(15,29,25,.18);border-radius:12px;box-shadow:0 1px 2px rgba(15,29,25,.06),0 12px 32px -8px rgba(15,29,25,.16);font:400 .8125rem/1.4 Inter,system-ui,sans-serif;color:#0f1d19}.ds-status-title{margin:0 0 8px;font:600 .9375rem/1.2 'Inter Tight',Inter,sans-serif}.ds-meter{height:4px;margin-bottom:10px;border-radius:4px;background:#e2ece7;overflow:hidden}.ds-meter span{display:block;width:70%;height:100%;background:#135443}.ds-status dl{margin:0}.ds-status dl div{display:flex;justify-content:space-between;padding:7px 0;border-top:1px solid rgba(15,29,25,.10)}.ds-status dt{color:#4a5a54}.ds-status dd{margin:0;display:flex;align-items:center;gap:6px;color:#4a5a54}.ds-status dd.ok,.ds-status dd.busy{color:#0f1d19}.ds-status dd.ok::before,.ds-status dd.busy::before{content:'';width:7px;height:7px;border-radius:50%;background:#135443}.ds-status dd.busy::before{background:#f2aa6b}"
+    },
+    {
+      "name": "Result Chip",
+      "kind": "chip",
+      "refersTo": "result-chip",
+      "description": "Mono label above each client quote.",
+      "html": "<span class=\"ds-chip\">[Real result]</span>",
+      "css": ".ds-chip{display:inline-block;padding:5px 8px;border-radius:6px;background:#fbeadb;color:#7a4515;font:500 .6875rem/1 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky paper nav with wordmark, links, language switch and a small ink button.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-wordmark\">Behow</span><span class=\"ds-links\"><a href=\"#\">Services</a><a href=\"#\">How it works</a><a href=\"#\">Our work</a></span><span class=\"ds-lang\"><button aria-pressed=\"true\">EN</button><button aria-pressed=\"false\">ES</button></span><a class=\"ds-nav-btn\" href=\"#\">Book a call</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:28px;height:72px;padding:0 24px;background:rgba(241,244,242,.92);border-bottom:1px solid rgba(15,29,25,.10);font-family:Inter,system-ui,sans-serif;color:#0f1d19}.ds-wordmark{font:650 1.125rem/1 'Inter Tight',Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase}.ds-links{flex:1;display:flex;justify-content:center;gap:28px}.ds-links a{font-size:.9688rem;font-weight:500;color:#0f1d19;opacity:.86;text-decoration:none}.ds-links a:hover{opacity:1}.ds-lang{display:inline-flex;padding:3px;gap:2px;border:1px solid rgba(15,29,25,.18);border-radius:8px}.ds-lang button{height:30px;min-width:38px;border:0;border-radius:5px;background:transparent;color:#4a5a54;font:500 .75rem/1 'IBM Plex Mono',monospace;letter-spacing:.08em;cursor:pointer}.ds-lang button[aria-pressed=true]{background:#0f1d19;color:#fff}.ds-nav-btn{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:6px;background:#0f1d19;color:#fff;font:500 .9375rem/1 Inter,sans-serif;text-decoration:none}.ds-nav-btn:hover{background:#24352f}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Production Desk",
+    "overview": "Behow's course is shown being made. The page is a calm, organised studio desk: white work surfaces on a cool paper ground, a course player on screen, and a status card that moves from Brief to Launch. The visitor, usually an expert who has never made a course, should leave feeling the process is managed for them. Nothing on the desk is loud. The work carries the interest, not decoration.\n\nThe structure borrows the confidence of a serious software site: a centred hero, tabs over one large panel, a headline split into a grey and a black line, one inset colour field. Behow makes that structure its own through the course itself: the player mock, the Course status card and the film-leader stand-ins for missing video. It is light only, serious rather than playful, and restrained. Near-black is the action colour, evergreen is the one colour field, and apricot is the warm light that marks selection and success.",
+    "keyCharacteristics": [
+      "Cool paper ground (#f1f4f2) with white panels and hairline borders; shadows only on things that float.",
+      "One headline family, Inter Tight at 500, with tight negative tracking; never bold.",
+      "Near-black buttons on light surfaces, apricot buttons on evergreen.",
+      "Evergreen for every dark surface: the top bar, the colour field and the closing call.",
+      "Mono uppercase for measurements and labels attached to content: timings, results, placeholders, the call's length.",
+      "One gap between all sections, owned by the page rather than by each section.",
+      "One authored motion moment: the Course status card ticking through its stages."
+    ],
+    "rules": [
+      {
+        "name": "The Ink Is The Action Rule",
+        "body": "On light surfaces every primary action is a Production Ink button with white text. On evergreen it becomes apricot with ink text. No other button colours.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Green Rule",
+        "body": "Every dark surface uses the same Evergreen. A second, darker green reads as a mismatch, not a system.",
+        "section": "colors"
+      },
+      {
+        "name": "The Warm Light Rule",
+        "body": "Apricot marks selection, warmth and success: the chosen tab, the button on dark, list marks, the in-progress dot, the result chip. It is never a large field outside the selected tab.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Weight Rule",
+        "body": "Headings are Inter Tight 500 with negative tracking (-0.01 to -0.035em). Never bold.",
+        "section": "typography"
+      },
+      {
+        "name": "The Split Headline Rule",
+        "body": "The grey-then-black headline is the page's signature title device. It appears at most twice on a page.",
+        "section": "typography"
+      },
+      {
+        "name": "The Measurement Rule",
+        "body": "Mono uppercase is for measurements and labels attached to content. It never sits above a heading as an eyebrow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Floating Things Rule",
+        "body": "Cards, panels and the colour field never carry shadows. Only windows, popovers and screens float.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do make every primary action a Production Ink (#0f1d19) button with a 6px radius on light surfaces, and an Apricot (#f2aa6b) button on Evergreen.",
+      "Do use Evergreen (#135443) for every dark surface.",
+      "Do keep headings in Inter Tight 500 with negative tracking (-0.01 to -0.035em).",
+      "Do space sections only with `--chapter` on `main`, and join paired sections with `--beat`.",
+      "Do keep panels white on Cool Paper with 1px hairlines, and reserve shadows for floating windows and screens.",
+      "Do use mono uppercase for timings, results, placeholders and other measurements.",
+      "Do keep unconfirmed facts in brackets until the real value is supplied."
+    ],
+    "donts": [
+      "Don't add a dark theme, neon accents or a second green.",
+      "Don't introduce a playful or quirky display face, or set headings bold.",
+      "Don't put a mono label above a heading as an eyebrow.",
+      "Don't add vertical padding to individual sections; it stacks into uneven gaps.",
+      "Don't use the split grey-and-black headline more than twice on a page.",
+      "Don't spread apricot into large fields beyond the selected tab.",
+      "Don't add a second scroll-triggered animation; the status card is the one moment."
+    ]
+  }
+}
